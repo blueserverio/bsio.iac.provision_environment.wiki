@@ -69,14 +69,12 @@ Archived notes, decisions, or minutes from team meetings.
 ---
 
 ## Community & Support
-Join us on [Gitter](link-to-gitter) or [Discord](link-to-discord) for discussions and support. You can also use the project's [Issue Tracker](link-to-github-issues) for bug reports and feature requests.
+Join us on [Gitter](https://app.gitter.im/#/room/#bsio-server-infra-automation-project:gitter.im) or [Discord](https://discord.gg/aga4QCur) for discussions and support. You can also use the project's [Issue Tracker](https://github.com/blueserverio/bsio.iac.provision-environment/issues) for bug reports and feature requests.
 
 ## External Links
 - [Project Website](#)
-- [Related Projects](#)
-- [Presentations & Talks](#)
 
-_Last updated: [current-date]_
+_Last updated: 9/18/2023_
 
 _Found something amiss? Want to contribute to this documentation? We appreciate your feedback and contributions!_
 
